@@ -1,0 +1,37 @@
+[2026-06-09 13:08:40] [INFO    ] [root] [logging_utils.py:166] ══════════════════════════════════════════════════════════════════════
+[2026-06-09 13:08:40] [INFO    ] [root] [logging_utils.py:167] LOGGING SYSTEM INITIALIZED
+[2026-06-09 13:08:40] [INFO    ] [root] [logging_utils.py:168] Python  : 3.12.3
+[2026-06-09 13:08:40] [INFO    ] [root] [logging_utils.py:169] PID     : 15391
+[2026-06-09 13:08:40] [INFO    ] [root] [logging_utils.py:170] Log Dir : /home/jopoku/code_H/Python/Projects/UART_listener/logs
+[2026-06-09 13:08:40] [INFO    ] [root] [logging_utils.py:171] ══════════════════════════════════════════════════════════════════════
+[2026-06-09 13:08:46] [INFO    ] [root] [main.py:9] Communication Device: /dev/ttyS29
+[2026-06-09 13:08:46] [CRITICAL] [root] [logging_utils.py:151] UNCAUGHT EXCEPTION
+Traceback (most recent call last):
+  File "/home/jopoku/code_H/Python/Projects/UART_listener/venv/lib/python3.12/site-packages/serial/serialposix.py", line 398, in _reconfigure_port
+    orig_attr = termios.tcgetattr(self.fd)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+termios.error: (5, 'Input/output error')
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/jopoku/code_H/Python/Projects/UART_listener/main.py", line 13, in <module>
+    with serial.Serial(device, baudrate=baudrate,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jopoku/code_H/Python/Projects/UART_listener/venv/lib/python3.12/site-packages/serial/serialutil.py", line 244, in __init__
+    self.open()
+  File "/home/jopoku/code_H/Python/Projects/UART_listener/venv/lib/python3.12/site-packages/serial/serialposix.py", line 332, in open
+    self._reconfigure_port(force_update=True)
+  File "/home/jopoku/code_H/Python/Projects/UART_listener/venv/lib/python3.12/site-packages/serial/serialposix.py", line 401, in _reconfigure_port
+    raise SerialException("Could not configure port: {}".format(msg))
+serial.serialutil.SerialException: Could not configure port: (5, 'Input/output error')
+[2026-06-09 13:10:36] [INFO    ] [root] [logging_utils.py:166] ══════════════════════════════════════════════════════════════════════
+[2026-06-09 13:10:36] [INFO    ] [root] [logging_utils.py:167] LOGGING SYSTEM INITIALIZED
+[2026-06-09 13:10:36] [INFO    ] [root] [logging_utils.py:168] Python  : 3.12.3
+[2026-06-09 13:10:36] [INFO    ] [root] [logging_utils.py:169] PID     : 15432
+[2026-06-09 13:10:36] [INFO    ] [root] [logging_utils.py:170] Log Dir : /home/jopoku/code_H/Python/Projects/UART_listener/logs
+[2026-06-09 13:10:36] [INFO    ] [root] [logging_utils.py:171] ══════════════════════════════════════════════════════════════════════
+[2026-06-09 13:10:36] [INFO    ] [root] [main.py:9] Communication Device: /dev/ttyUSB0
+[2026-06-09 13:10:36] [INFO    ] [root] [main.py:17] Requested/active baud rate: 46080
+
+
